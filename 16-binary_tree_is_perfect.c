@@ -21,8 +21,8 @@ static int hauteur_arbre(const binary_tree_t *arbre)
 }
 
 /**
- * est_parfait_jusqua -
- * Vérifie qu'un sous-arbre est parfait à une hauteur donnée
+ * est_parfait_jusqua - Vérifie qu'un sous-arbre est parfait à une hauteur
+ * donnée
  * @arbre: pointeur vers le nœud à vérifier
  * @hauteur: hauteur attendue pour ce nœud, en arêtes
  *
